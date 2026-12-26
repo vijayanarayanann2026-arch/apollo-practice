@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apollo Computer Education Ltd.</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 16px/26px Inter,Arial,sans-serif;color:#252525;background:#fff;overflow-x:hidden}
+h1,h2,h3,.p,summary{font-family:Poppins,Arial,sans-serif}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+section{scroll-margin-top:81px;padding:72px 32px;position:relative;overflow:hidden}
+.wrap{max-width:1216px;margin:auto;position:relative}
+h2{font-size:36px;line-height:44px;letter-spacing:-.25px;font-weight:700}
+.lead{font-size:18px;line-height:28px}
+.head{max-width:768px;margin:0 auto 48px;text-align:center}
+.head .lead{color:#5f5e5e;margin-top:16px}
+.p,.btn{font:600 15px/20px Poppins,Arial,sans-serif;letter-spacing:.25px}
+.btn{display:inline-flex;gap:8px;align-items:center;justify-content:center;padding:14px 24px;border-radius:12px;background:#ffdf22;color:#a90012;border:0;cursor:pointer;box-shadow:0 4px 6px -1px #0000001a}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1a73e8;outline-offset:2px}
+
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #e4e2e1;padding:0 32px}
+.bar{height:80px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;gap:12px;align-items:center}
+.brand img{width:177px;height:48px;border-radius:6px}
+.brand b{display:block;font:600 15px/20px Poppins,sans-serif;color:#d50019;letter-spacing:-.375px}
+.brand small{font:600 12px/16px Inter,sans-serif;color:#5f5e5e}
+nav{display:flex;gap:24px;align-items:center}
+nav .btn{padding:10px 20px}
+#menu{display:none;background:none;border:0;font-size:28px;cursor:pointer}
+
+.hero{background:linear-gradient(153deg,#d50019 50%,#a90012);color:#fff}
+.hero:before,.enq:after,.cta:after{content:"";position:absolute;width:320px;height:320px;border-radius:50%;background:#ffdf221a}
+.hero:before{top:-96px;right:-96px}
+.hero .wrap{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:center}
+.pill{display:inline-flex;gap:8px;align-items:center;padding:7px 15px;border:1px solid #ffdf2266;border-radius:99px;background:#a90012b3;color:#ffdf22;font-size:12px;line-height:16px}
+h1{font-size:48px;line-height:58px;font-weight:800;letter-spacing:-.5px;margin:24px 0}
+.actions{display:flex;flex-wrap:wrap;gap:16px;margin:32px 0 24px}
+.actions .white{background:#fff;color:#d50019}
+.trust{background:#a90012;padding:9px 17px}
+.trust i{width:20px;height:4px;border-radius:9px;background:#ffdf22}
+.visual{position:relative;padding:12px;border:1px solid #ffdf224d;border-radius:24px;background:#a9001280;box-shadow:0 25px 50px -12px #00000040}
+.visual>img{width:100%;height:384px;object-fit:cover;border-radius:20px}
+.float{position:absolute;display:flex;gap:10px;align-items:center;padding:10px 16px;border-radius:16px;font-size:12px;box-shadow:0 10px 15px -3px #0000001a}
+.f1{top:-16px;left:-16px;background:#fff;color:#252525}
+.f2{bottom:-16px;right:-16px;background:#ffdf22;color:#a90012}
+.ico{display:flex;align-items:center;justify-content:center;width:48px;height:48px;flex:none;border-radius:12px;background:#ffedea}
+.f1 .ico{width:32px;height:32px}
+
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.card{border:1px solid #ffdf22;border-top-width:4px;border-radius:16px;padding:28px 24px 24px;box-shadow:0 4px 6px -1px #0000001a;color:#5f5e5e}
+.card h3{font-size:18px;color:#252525;margin:16px 0}
+.quote{display:flex;gap:12px;align-items:center;width:fit-content;margin:48px auto 0;padding:16px 24px;border:1px solid #ffdf2299;border-radius:20px;background:#fff6d8;font-size:18px}
+
+.enq{background:linear-gradient(148deg,#a90012,#d50019);color:#fff}
+.enq:after{right:-96px;bottom:-96px}
+.enq .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;z-index:1}
+.enq h2{color:#ffdf22;margin-bottom:24px}
+.frame{margin-top:24px;padding:8px;border:1px solid #ffdf224d;border-radius:24px;background:#ffffff1a}
+.frame img{width:100%;height:320px;object-fit:cover;border-radius:20px}
+form{background:#fff;color:#252525;border-radius:24px;padding:32px;box-shadow:0 25px 50px -12px #00000040}
+.fhead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e4e2e1;padding-bottom:16px;margin-bottom:24px}
+.fhead h3{color:#d50019;font-size:22px;line-height:30px}
+.fhead span{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:#fff6d8}
+label{display:block;margin-bottom:16px}
+label em{color:#d50019;font-style:normal}
+input{display:block;width:100%;margin-top:6px;padding:15px 16px;border:1px solid #e4e2e1;border-radius:12px;font:400 16px Inter,sans-serif}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form .btn{width:100%;padding:18px;margin-top:8px}
+form .btn:disabled{opacity:.6;cursor:wait}
+.note{text-align:center;font-size:14px;line-height:22px;color:#5f5e5e;margin-top:20px}
+#msg{text-align:center;font-weight:600;margin-top:12px}
+
+.reviews{background:#fff6d8}
+.reviews h2{max-width:480px;margin:auto}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.review{display:flex;flex-direction:column;gap:12px;background:#fff;border:1px solid #e4e2e1;border-radius:16px;padding:24px;box-shadow:0 4px 6px -1px #0000001a}
+.stars{display:flex;gap:4px}
+.who{display:flex;gap:12px;align-items:center;margin-top:auto;padding-top:16px;border-top:1px solid #e4e2e1;font-size:14px;line-height:22px;color:#5f5e5e}
+.who i{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:#d50019;color:#fff;font:600 12px Poppins,sans-serif}
+.who b{display:block;color:#252525;font:600 15px/20px Poppins,sans-serif}
+
+.faq{max-width:832px;margin:auto}
+details{border:1px solid #e4e2e1;border-radius:16px;margin-bottom:16px;box-shadow:0 1px 1px #0000000d}
+details[open]{border-color:#d50019}
+summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;font-size:18px;font-weight:600;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+details[open] summary{color:#d50019}
+summary .open,details[open] summary .closed{display:none}
+details[open] summary .open{display:block}
+details p{padding:0 24px 20px;color:#5f5e5e}
+
+.cta{background:linear-gradient(90deg,#a90012,#d50019,#a90012);color:#fff;text-align:center}
+.cta:before{content:"";position:absolute;top:-64px;left:-64px;width:224px;height:224px;border:4px solid #ffdf2240;border-radius:50%}
+.cta:after{right:-64px;bottom:-64px}
+.cta .lead{max-width:738px;margin:24px auto}
+.cta .btn{padding:18px 32px;position:relative;z-index:1}
+.cta .p{color:#ffdf22;margin-top:24px}
+
+footer{scroll-margin-top:81px;background:#a90012;color:#ffffffe6;border-top:1px solid #ffdf2233;padding:56px 32px 32px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;padding-bottom:40px;border-bottom:1px solid #fff3}
+footer h3,.gold{color:#ffdf22;font-size:18px;margin-bottom:16px}
+footer img.logo{width:207px;height:56px;border-radius:6px;margin-bottom:16px}
+footer h3.name{margin:0}
+.tag{font:600 12px/16px Poppins,sans-serif;color:#ffdf22;letter-spacing:.6px}
+footer ul{list-style:none;display:grid;gap:10px}
+footer li{display:flex;gap:10px;align-items:center}
+.social{display:flex;gap:12px;margin-top:12px}
+.social a{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:#ffffff1a}
+.bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:24px;font-size:14px}
+
+@media(max-width:1100px){
+ .brand div{display:none}
+ .cards{grid-template-columns:1fr 1fr}
+}
+@media(max-width:900px){
+ #menu{display:block}
+ nav{display:none;position:absolute;top:80px;left:0;right:0;flex-direction:column;background:#fff;padding:24px;border-bottom:1px solid #e4e2e1}
+ nav.show{display:flex}
+ .hero .wrap,.enq .wrap,.cols{grid-template-columns:1fr}
+ .three{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+ .review{flex:0 0 85%;scroll-snap-align:start}
+}
+@media(max-width:560px){
+ section{padding:56px 20px}
+ header{padding:0 20px}
+ h1{font-size:34px;line-height:42px}
+ h2{font-size:28px;line-height:36px}
+ .cards,.two{grid-template-columns:1fr}
+ form{padding:24px 20px}
+ .visual>img,.frame img{height:260px}
+ .pill{border-radius:16px}
+ .f1{left:8px}.f2{right:8px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#home">
+   <img data-a="5efc142532afe1d5.png" alt="Apollo logo">
+   <div><b>APOLLO COMPUTER EDUCATION LTD.</b><small>A Part of Multi Crore Apollo Colleges Group</small></div>
+  </a>
+  <button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav class="p">
+   <a href="#home">Home</a><a href="#about">About Us</a><a href="#about">Courses</a><a href="#about">Achievements</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+   <a class="btn" href="#enquire">ENQUIRE NOW</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="wrap">
+  <div>
+   <span class="pill p"><img data-a="d35ee650817ed1ac.svg" alt="">WELCOME TO APOLLO COMPUTER EDUCATION</span>
+   <h1>Your Journey from Computer Beginner to Digital Expert Starts Here!</h1>
+   <p class="lead">Technology is changing the world, and the right computer skills can change your future. At Apollo Computer Education, we make learning simple, practical, and accessible to everyone. Whether you're starting from zero or looking to upgrade your skills, we're here to guide you at every step.</p>
+   <div class="actions">
+    <a class="btn" href="#about"><img data-a="4bf24d775419c09e.svg" alt="">EXPLORE OUR COURSES</a>
+    <a class="btn white" href="#enquire">GET STARTED TODAY<img data-a="db5830356e1644c2.svg" alt=""></a>
+   </div>
+   <span class="pill trust p"><i></i>Learn Smart. Build Skills. Create Your Future.</span>
+  </div>
+  <div class="visual">
+   <img data-a="0b2ee14e4300be2f.png" alt="Student learning computer programming on a laptop">
+   <div class="float f1 p"><span class="ico"><img data-a="54b462f5a1915927.svg" alt=""></span>C • Python • Java</div>
+   <div class="float f2 p"><img data-a="176704492ac4e31b.svg" alt="">Practical Digital Skills</div>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="head">
+  <h2>Learning Today. Achieving Tomorrow.</h2>
+  <p class="lead">Every successful career begins with the right knowledge and guidance. At Apollo Computer Education, we believe in helping learners turn their curiosity into confidence and their skills into opportunities.</p>
+ </div>
+ <div class="wrap">
+  <div class="cards">
+   <article class="card"><span class="ico"><img data-a="4ceb5891392f61bb.svg" alt=""></span><h3>Practical Learning</h3><p>Learn through hands-on computer training and real-world applications.</p></article>
+   <article class="card"><span class="ico"><img data-a="577f723dd98a4372.svg" alt=""></span><h3>Expert Guidance</h3><p>Get structured learning support to understand concepts with confidence.</p></article>
+   <article class="card"><span class="ico"><img data-a="3a7aa841e7b2d0a0.svg" alt=""></span><h3>Skill Development</h3><p>Build essential digital and programming skills for the future.</p></article>
+   <article class="card"><span class="ico"><img data-a="660a0dfa19d5ffad.svg" alt=""></span><h3>Career Growth</h3><p>Develop the knowledge and confidence to explore new opportunities.</p></article>
+  </div>
+  <p class="quote p"><img data-a="0d473bcaa0ceb420.svg" alt="">We don't just teach computers. We help people become confident with technology.</p>
+ </div>
+</section>
+
+<section class="enq" id="enquire">
+ <div class="wrap">
+  <div>
+   <h2>Your Future in Technology Begins with One Step!</h2>
+   <p class="lead">Have questions about our courses? Not sure where to begin? Don't worry! Share your details, and our team will help you find the right learning path based on your interests and goals.</p>
+   <div class="frame"><img data-a="bebca95db26d8cb3.png" alt="Student discovering programming and digital skills on a laptop"></div>
+  </div>
+  <form id="form">
+   <div class="fhead"><h3>LET'S GET YOU STARTED!</h3><span><img data-a="bb3cf58f6530a592.svg" alt=""></span></div>
+   <label class="p">Full Name <em>*</em><input name="name" placeholder="Enter your full name" autocomplete="name" required></label>
+   <div class="two">
+    <label class="p">Mobile Number <em>*</em><input name="phone" type="tel" placeholder="Enter your mobile number" autocomplete="tel" pattern="[0-9+ \-]{7,15}" title="7 to 15 digits" required></label>
+    <label class="p">Email Address <em>*</em><input name="email" type="email" placeholder="Enter your email address" autocomplete="email" required></label>
+   </div>
+   <button class="btn" id="send">ENQUIRE NOW<img data-a="8c20ca45c6539f69.svg" alt=""></button>
+   <p id="msg" role="status"></p>
+   <p class="note">Our team will contact you to help you understand the available learning options.</p>
+  </form>
+ </div>
+</section>
+
+<section class="reviews" id="reviews">
+ <div class="head">
+  <h2>Real Learning. Real Experiences. Real Growth.</h2>
+  <p class="lead">The best way to understand the value of education is through the experiences of learners. Discover what our students have to say about their learning journey with Apollo Computer Education.</p>
+ </div>
+ <div class="wrap three">
+  <article class="review"><div class="stars"></div><p>"The learning experience was helpful and engaging. The concepts became easier to understand through practical sessions and guidance."</p><div class="who"><i>SN</i><div><b>Student Name</b>Sample Student Feedback</div></div></article>
+  <article class="review"><div class="stars"></div><p>"A great place to improve computer knowledge and develop new skills. The learning process made me more confident."</p><div class="who"><i>SN</i><div><b>Student Name</b>Sample Student Feedback</div></div></article>
+  <article class="review"><div class="stars"></div><p>"I appreciated the structured approach to learning. It helped me understand computer concepts step by step."</p><div class="who"><i>SN</i><div><b>Student Name</b>Sample Student Feedback</div></div></article>
+ </div>
+</section>
+
+<section id="faqs">
+ <div class="head">
+  <h2>Got Questions? We've Got Answers!</h2>
+  <p class="lead">Here are some common questions to help you understand how Apollo Computer Education can support your learning journey.</p>
+ </div>
+ <div class="faq">
+  <details open><summary>Do I need prior computer knowledge to join?</summary><p>Not at all! Beginners are welcome. Our learning approach starts with the fundamentals and gradually moves towards advanced concepts.</p></details>
+  <details><summary>What courses are available?</summary><p>Share your details in the enquiry form and our team will tell you about the available courses.</p></details>
+  <details><summary>Is practical training included?</summary><p>Our learning includes hands-on computer training. Ask our team about the course you are interested in.</p></details>
+  <details><summary>Can beginners learn programming?</summary><p>Yes, beginners are welcome. Learning starts with the fundamentals.</p></details>
+  <details><summary>How can I enrol in a course?</summary><p>Fill in the enquiry form and our team will guide you.</p></details>
+  <details><summary>How can I get more information about the courses?</summary><p>Fill in the enquiry form and our team will contact you.</p></details>
+ </div>
+</section>
+
+<section class="cta">
+ <h2>Your Learning Journey Starts Today!</h2>
+ <p class="lead">Every expert was once a beginner. Take the first step towards building your computer knowledge and developing skills for tomorrow.</p>
+ <a class="btn" href="#enquire">START YOUR JOURNEY<img data-a="1cfbd47a5735c676.svg" alt=""></a>
+ <p class="p">Success Starts Here – Apollo Computer Education.</p>
+</section>
+</main>
+
+<footer id="contact">
+ <div class="wrap">
+  <div class="cols">
+   <div>
+    <img class="logo" data-a="5efc142532afe1d5.png" alt="Apollo logo">
+    <h3 class="name">APOLLO COMPUTER EDUCATION LTD.</h3>
+    <p class="tag">SUCCESS STARTS HERE.</p>
+    <p style="font-size:14px;line-height:22px;margin-top:16px;max-width:384px">We believe computer education is the foundation of a brighter digital future. Our goal is to make technology learning simple, practical, and meaningful for everyone.</p>
+   </div>
+   <div>
+    <h3>QUICK LINKS</h3>
+    <ul><li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#about">Courses</a></li><li><a href="#reviews">Student Feedback</a></li><li><a href="#faqs">FAQs</a></li><li><a href="#contact">Contact Us</a></li></ul>
+   </div>
+   <div>
+    <h3>GET IN TOUCH</h3>
+    <ul>
+     <li><img data-a="d2011d398a25742d.svg" alt="">Phone: [Contact Number]</li>
+     <li><img data-a="801c9f8ff3592966.svg" alt="">Email: [Official Email]</li>
+     <li><img data-a="4b2b92c5fbd95989.svg" alt="">Address: [Institution Address]</li>
+    </ul>
+    <p class="tag" style="margin-top:20px">SOCIAL MEDIA</p>
+    <div class="social">
+     <a href="#" aria-label="Instagram"><img data-a="a1855ac1fc982a76.svg" alt=""></a>
+     <a href="#" aria-label="Facebook"><img data-a="9e6edf8af859ebd9.svg" alt=""></a>
+     <a href="#" aria-label="YouTube"><img data-a="bca338f5aa4b3cc2.svg" alt=""></a>
+     <a href="#" aria-label="LinkedIn"><img data-a="2b74a14d1102691c.svg" alt=""></a>
+    </div>
+   </div>
+  </div>
+  <div class="bottom"><span>© 2026 Apollo Computer Education Ltd. All Rights Reserved.</span><span class="tag">SUCCESS STARTS HERE.</span></div>
+ </div>
+</footer>
+
+<script>
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyJ2A94_36X2X_i8IkAW8RS3d-HqhDdKvqBgfREUf8MqZbidukHfg92NHCd1IPeHK4s/exec";
+const FIGMA = "https://www.figma.com/api/mcp/asset/7e4f3b46-2d47-42db-b97c-33f241981b32/";
+
+// Stars and FAQ icons
+document.querySelectorAll(".stars").forEach(el => el.innerHTML = '<img data-a="07224712bd878141.svg" alt="">'.repeat(5));
+document.querySelectorAll("summary").forEach(el => el.insertAdjacentHTML("beforeend",
+  '<img class="closed" data-a="207434a06900bef2.svg" alt=""><img class="open" data-a="0b7ed7f0ea3edb93.svg" alt="">'));
+
+// Use the local copy in assets/ if present, otherwise the temporary Figma link
+document.querySelectorAll("img[data-a]").forEach(img => {
+  img.onerror = () => { img.onerror = null; img.src = FIGMA + img.dataset.a; };
+  img.src = "assets/" + img.dataset.a;
+});
+
+const nav = document.querySelector("nav");
+const menu = document.getElementById("menu");
+menu.onclick = () => menu.setAttribute("aria-expanded", nav.classList.toggle("show"));
+nav.onclick = () => { nav.classList.remove("show"); menu.setAttribute("aria-expanded", false); };
+
+const form = document.getElementById("form");
+const send = document.getElementById("send");
+const msg = document.getElementById("msg");
+
+function finish(text, color) {
+  msg.textContent = text;
+  msg.style.color = color;
+  send.disabled = false;
+}
+function showSuccess() {
+  form.reset();
+  finish("Thank you! Your enquiry has been sent.", "#137333");
+}
+function showError() {
+  finish("Your enquiry was not sent. Check your internet connection and try again.", "#d50019");
+}
+
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  const name = form.elements.name.value.trim();
+  const email = form.elements.email.value.trim();
+  const phone = form.elements.phone.value.trim();
+  if (!name || !email || !phone) return finish("Please fill in all three fields.", "#d50019");
+
+  send.disabled = true;
+  msg.textContent = "Sending…";
+  msg.style.color = "#5f5e5e";
+
+  const url = SCRIPT_URL + "?" + new URLSearchParams({ name, email, phone });
+  fetch(url, { method: "GET", mode: "no-cors" })
+    .then(() => showSuccess())
+    .catch(() => showError());
+});
+</script>
+</body>
+</html>
